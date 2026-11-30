@@ -44,6 +44,7 @@ I write on [my blog](https://agusgonzaleznic.com/blog), and some of it is on [Me
 # 🤝 Let's Collaborate
 
 I'm open to collaborating on:
+
 - Cloud and systems architecture projects
 - High-performance team management initiatives
 - Leadership coaching
